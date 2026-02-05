@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chocolate Heaven</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #fff6ec;
+      color: #4a2c2a;
+    }
+
+    header {
+      background: linear-gradient(135deg, #5a2d0c, #8b4513);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #ffd9a0;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #6b2f14;
+    }
+
+    /* Home */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .hero img {
+      width: 100%;
+      border-radius: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 15px;
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Testimonials */
+    .testimonials {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    /* Contact */
+    form {
+      max-width: 600px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    button {
+      background: #6b2f14;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #8b4513;
+    }
+
+    footer {
+      background: #5a2d0c;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🍫 Chocolate Heaven</h1>
+  <p>Where Every Bite Is Pure Happiness</p>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home">
+  <h2>Welcome to Chocolate Heaven</h2>
+  <div class="hero">
+    <p>
+      Chocolate Heaven is your ultimate destination for rich, creamy,
+      handcrafted chocolates made with love. From dark indulgence to
+      colorful sweet treats — we turn cocoa dreams into reality.
+    </p>
+    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c" alt="Chocolate">
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Our Chocolate Gallery</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1548907040-4baa42d10919" alt="">
+    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587" alt="">
+    <img src="https://images.unsplash.com/photo-1511381939415-e44015466834" alt="">
+    <img src="https://images.unsplash.com/photo-1599599810769-bcde5a160d32" alt="">
+  </div>
+</section>
+
+<section id="testimonials">
+  <h2>What Our Customers Say</h2>
+  <div class="testimonials">
+    <div class="card">
+      ⭐⭐⭐⭐⭐  
+      <p>“Absolutely the best chocolate experience ever. I’m addicted!”</p>
+      <strong>- Aakanksha Patil.</strong>
+    </div>
+    <div class="card">
+      ⭐⭐⭐⭐⭐  
+      <p>“Beautiful presentation and unreal flavor. Chocolate Heaven indeed.”</p>
+      <strong>- Pratik Patil.</strong>
+    </div>
+    <div class="card">
+      ⭐⭐⭐⭐⭐  
+      <p>“Perfect for gifts and personal treats. Highly recommended!”</p>
+      <strong>- Mahesh Thorat.</strong>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="4" placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 Chocolate Heaven 🍫 | All Rights Reserved
+</footer>
+
+</body>
+</html>
